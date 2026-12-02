@@ -1,6 +1,6 @@
 """Procedure to register a new WiFi network on the robot, as data.
 
-Shared by the widget (tutorial screen) and the command line (`wifi_check.py --tutorial`).
+Displayed by the command line (`wifi_check.py --tutorial`).
 Nothing here is executed: the commands are only displayed, to be run by hand on the robot.
 No secret is written in this file: the WiFi password is typed on the robot, without echo.
 """
@@ -16,7 +16,7 @@ STEPS = [
     },
     {
         "title": "2. Vérifier la connexion",
-        "text": "Dans ce widget, cliquer sur ↻. Le robot doit afficher le nom du partage de connexion. "
+        "text": "Lancer `python wifi_check.py --host picrawler.local`. Le robot doit afficher le nom du partage de connexion. "
                 "S'il est injoignable, attendre une minute puis réessayer.",
         "commands": [],
     },
@@ -58,13 +58,13 @@ STEPS = [
     },
     {
         "title": "7. Vérifier",
-        "text": "Dans ce widget, cliquer sur ↻ : le WiFi du PC et celui du robot doivent être identiques.",
+        "text": "Relancer `python wifi_check.py --host picrawler.local` : le WiFi du PC et celui du robot doivent être identiques.",
         "commands": [],
     },
 ]
 
 LIMITS = (
-    "Limites : le PC et le robot doivent être sur le même réseau pour que ce widget les voie. "
+    "Limites : le PC et le robot doivent être sur le même réseau pour que le script les voie. "
     "Un WiFi avec identifiant personnel (WPA-Enterprise) ou avec portail de connexion n'est pas "
     "couvert par cette procédure. Certains réseaux isolent les appareils entre eux."
 )
