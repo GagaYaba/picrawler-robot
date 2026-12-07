@@ -1,7 +1,7 @@
 # picrawler-robot
 
 Programmes liés au robot SunFounder PiCrawler (Raspberry Pi 4) : outils côté PC pour le piloter,
-et plus tard le code qui tourne sur le Pi. Ce dépôt est un sous-module de `picrawler-control`.
+et plus tard le code qui tourne sur le Pi. Ce dépôt est un sous-module de [picrawler-control](https://github.com/GagaYaba/picrawler-control). L'API de pilotage est dans [picrawler-backend](https://github.com/GagaYaba/picrawler-backend).
 
 ## Outils WiFi (`tools/wifi/`)
 
@@ -38,6 +38,8 @@ sudo python3 -m picrawler_robot.keyboard_control
 
 Le dossier `src` doit être dans `PYTHONPATH` (`cd src` avant de lancer).
 
+Ces scripts sont des outils d'essai : ils pilotent le robot directement, sans passer par `SafeRobot` du backend, et leurs plages de vitesse (jusqu'à 90) dépassent celles de `SafeRobot` (20 à 70). Ils se lancent robot sous les yeux, batterie relevée avant. L'intégration au backend est `[À DÉCIDER]`.
+
 Limites : réglage de la correction établi sur 3 essais, mesures manuelles approximatives (scotch et mètre), sur parquet ; la rotation réelle d'un virage n'est mesurée que visuellement (30 donne environ 20 à 30°). Les modules sont testés avec un faux robot, sans matériel ; l'essai réel de ces modules sur le Pi est `[À RÉALISER]`.
 
 ## Tests
@@ -46,4 +48,8 @@ Limites : réglage de la correction établi sur 3 essais, mesures manuelles appr
 python -m unittest discover -s tests
 ```
 
-Les tests couvrent la lecture des sorties `netsh` et `nmcli`, le verdict de comparaison et le contenu du tutoriel (aucun secret dans les commandes). La lecture sur le robot réel a été vérifiée à la main.
+Les tests (26) utilisent un faux robot et ne demandent aucun matériel. Ils couvrent le volume audio, le plan de marche, les commandes clavier, la lecture des sorties `netsh` et `nmcli`, le verdict de comparaison WiFi et le contenu du tutoriel (aucun secret dans les commandes). La lecture WiFi sur le robot réel a été vérifiée à la main.
+
+## Branches
+
+La branche par défaut affichée par GitHub est `main` ; le développement se fait sur `develop`. Les branches de travail (`feat/`, `fix/`, `docs/`…) partent de `develop` et sont fusionnées par pull request.
