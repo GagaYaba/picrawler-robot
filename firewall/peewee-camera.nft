@@ -1,0 +1,15 @@
+#!/usr/sbin/nft -f
+# Camera stream (vilib, TCP 9000): reachable from the Pi itself only.
+# SSH tunnels (ssh -L 9000:127.0.0.1:9000 pi@<pi>) arrive on loopback and keep working.
+# Separate table: no change to the default policy, SSH is not touched.
+# Safe to load repeatedly: the table is recreated each time.
+
+add table inet peewee_camera
+delete table inet peewee_camera
+
+table inet peewee_camera {
+	chain input {
+		type filter hook input priority filter; policy accept;
+		tcp dport 9000 iifname != "lo" drop
+	}
+}
