@@ -11,5 +11,5 @@ Règles :
 - Jamais deux scripts pilotant les servos en même temps.
 - Mouvements : uniquement la liste blanche, toujours par `SafeRobot` côté backend.
 - Le flux caméra `vilib` n'a pas d'authentification : ne le lancer que le temps d'un test.
-- Branches depuis `develop`, commits Conventional Commits en anglais, aucune mention d'IA.
-- Aucune ligne Co-Authored-By, Claude-Session, « Requested by » ni « Generated with Claude Code » dans les commits ni dans les descriptions de PR.
+- Branches depuis `develop`, commits Conventional Commits en anglais.
+- Aucune attribution à un assistant IA dans les commits, les descriptions et les commentaires de PR : pas de Co-Authored-By, Claude-Session, « Requested by » ni « Generated with Claude Code ». Le sujet IA du produit (module IA, assistant embarqué) n'est pas concerné.
