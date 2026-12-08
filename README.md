@@ -1,6 +1,6 @@
 # picrawler-robot
 
-Programmes de PeeWee, robot compagnon construit sur le SunFounder PiCrawler (Raspberry Pi 4) : code qui tourne sur le robot et outils en ligne de commande côté PC. Ce dépôt est un sous-module de [picrawler-control](https://github.com/GagaYaba/picrawler-control). L'API de pilotage est dans [picrawler-backend](https://github.com/GagaYaba/picrawler-backend).
+Programmes de PiWee, robot compagnon construit sur le SunFounder PiCrawler (Raspberry Pi 4) : code qui tourne sur le robot et outils en ligne de commande côté PC. Ce dépôt est un sous-module de [picrawler-control](https://github.com/GagaYaba/picrawler-control). L'API de pilotage est dans [picrawler-backend](https://github.com/GagaYaba/picrawler-backend).
 
 ## Programmes du robot (`src/picrawler_robot/`)
 

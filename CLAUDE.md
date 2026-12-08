@@ -1,6 +1,6 @@
 # picrawler-robot
 
-Code qui tourne sur la Raspberry Pi 4 de PeeWee (Python 3.13) : `src/picrawler_robot/` (audio, marche, clavier).
+Code qui tourne sur la Raspberry Pi 4 de PiWee (Python 3.13) : `src/picrawler_robot/` (audio, marche, clavier).
 
 Vérifier avant de finir :
     python -m unittest discover -s tests
